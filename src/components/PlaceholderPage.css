@@ -1,0 +1,48 @@
+.placeholder-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background:
+    radial-gradient(var(--canvas-dot) 1px, transparent 1px) 0 0 / 24px 24px,
+    var(--canvas);
+  padding: 24px;
+}
+
+.placeholder-card {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-panel);
+  padding: 48px 56px;
+  max-width: 460px;
+  text-align: center;
+}
+
+.placeholder-eyebrow {
+  font-size: 12px;
+  color: var(--violet);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  margin-bottom: 12px;
+  display: block;
+}
+
+.placeholder-card h1 {
+  font-size: 28px;
+  margin-bottom: 12px;
+}
+
+.placeholder-card p {
+  color: var(--ink-soft);
+  font-size: 15px;
+  line-height: 1.6;
+  margin-bottom: 24px;
+}
+
+.placeholder-back {
+  display: inline-block;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--violet);
+}

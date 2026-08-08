@@ -1,0 +1,33 @@
+.preview-page {
+  min-height: 100vh;
+  background:
+    radial-gradient(var(--canvas-dot) 1px, transparent 1px) 0 0 / 22px 22px,
+    var(--canvas);
+}
+
+.preview-topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 16px;
+  border-bottom: 1px solid var(--line);
+  background: rgba(255,255,255,0.75);
+  backdrop-filter: blur(14px);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.preview-stage {
+  display: flex;
+  justify-content: center;
+  padding: 48px 20px;
+}
+
+.preview-frame {
+  background: var(--panel);
+  border-radius: 16px;
+  box-shadow: var(--shadow-float);
+  overflow: hidden;
+  transition: width 0.25s ease;
+}
